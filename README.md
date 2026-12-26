@@ -5,7 +5,7 @@
 <h1 align="center">这里是 feng，一个在西北工业大学读软件工程的学生，正在折腾 AI、计算机视觉和全栈开发。</h1>
 
 <p align="center">
-  <a href="https://github.com/feng129685">GitHub</a> ·
+  <a href="https://github.com/orafeng">GitHub</a> ·
   <a href="mailto:3160414947@qq.com">Email</a>
 </p>
 
@@ -37,10 +37,10 @@
 
 ## 项目
 
-- **[Data Structure Agent](https://github.com/feng129685/data-structure-agent)**  
+- **[Data Structure Agent](https://github.com/orafeng/data-structure-agent)**  
   AI 驱动的数据结构课程学习工作站。基于 `Node.js`、`SQLite` 和 `JWT` 构建。
 
-- **[VisionCraft Studio](https://github.com/feng129685/VisionCraft-Studio)**  
+- **[VisionCraft Studio](https://github.com/orafeng/VisionCraft-studio)**  
   计算机视觉工具集。基于 `Python` 和 `Jupyter` 构建。
 
 ---
@@ -48,16 +48,16 @@
 ## GitHub 面板
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=feng129685&show_icons=true&theme=tokyonight&bg_color=0d1117&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=feng129685&layout=compact&theme=tokyonight&bg_color=0d1117&hide_border=true&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top Langs" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=orafeng&show_icons=true&theme=tokyonight&bg_color=0d1117&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=orafeng&layout=compact&theme=tokyonight&bg_color=0d1117&hide_border=true&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top Langs" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=feng129685&theme=tokyonight&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=orafeng&theme=tokyonight&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=feng129685&bg_color=0d1117&color=58a6ff&line=1f6feb&point=c9d1d9&area=true&area_color=1f6feb&hide_border=true" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=orafeng&bg_color=0d1117&color=58a6ff&line=1f6feb&point=c9d1d9&area=true&area_color=1f6feb&hide_border=true" alt="Activity Graph" />
 </p>
 
 ---
@@ -74,9 +74,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/feng129685/feng129685/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/feng129685/feng129685/output/github-snake.svg" />
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/feng129685/feng129685/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orafeng/orafeng/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/orafeng/orafeng/output/github-snake.svg" />
+    <img alt="github contribution snake" src="https://raw.githubusercontent.com/orafeng/orafeng/output/github-snake.svg" />
   </picture>
 </p>
 
@@ -84,7 +84,7 @@
 
 ## 联系我
 
-- GitHub: [feng129685](https://github.com/feng129685)
+- GitHub: [orafeng](https://github.com/orafeng)
 - Email: [3160414947@qq.com](mailto:3160414947@qq.com)
 
 ---
@@ -93,4 +93,4 @@
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=feng129685&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=orafeng&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS)
